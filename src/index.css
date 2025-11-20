@@ -1,0 +1,183 @@
+*{
+    margin: 0px;
+    margin-right: 10px;
+    padding: 0px;
+    color: rgb(226, 183, 183);
+}
+body{
+    background-color: rgb(54, 39, 69);
+
+}
+.login{
+    margin: auto;
+    margin-top: 20%;
+    height: 300px;
+    width: 300px;
+    text-align: center;
+    border: 2px solid rgb(42, 20, 58);
+    border-radius: 20px;
+}
+.login input{
+    color: rgb(255, 123, 0);
+    margin-top: 15px;
+    padding:4px;
+    font-size: 20px;
+    background: none;
+    border: 2px solid black;
+    border-radius:10px;
+}
+.login button{
+    background: none;
+    margin-top: 15px;
+    font-size: 20px;
+    border-radius: 30px;
+    width: 70%;
+}
+.header{
+    width: 100vw;
+    margin: 25px 0 0 5px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 10px;
+}
+.header h1{
+    display: inline-block;
+    font-size: 22px;
+    margin-left:15px ;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.header button{
+    background-color: red;
+    color: aqua;
+    height: 40px;
+    font-size: 20px;
+    border-radius:10px;
+    margin: 12px;
+}
+.tasknumber{
+    margin-top:80px ;
+    display: flex;
+}
+.tasknumber div{
+    height: 100px;
+    display: inline-block;
+    width: 50%;
+    border-radius:10px;
+    margin: 10px;
+}
+.tasknumber1{
+    background-color: #923f3f;
+}
+.tasknumber2{
+    background-color: #593f92;
+}
+.tasknumber3{
+    background-color: #68c44c;
+}
+.tasknumber4{
+    background-color: #53505a;
+}
+.taskbarheading{
+    margin: 5px  0  0 20px;
+}
+.tasklist{
+    height: 250px;
+    margin: 70px 20px 0px 20px;
+    display: flex;
+    border: 2px dotted black;
+    overflow:scroll;
+
+}
+.tasklist div{
+    display: inline-block;
+    height: 200px;
+    width: 200px;
+    flex-shrink:0;
+    margin: 15px;
+    background-color:#68c44c; 
+    border-radius: 10px;
+}
+.tasklist div h4{
+color: #483333;
+}
+.tasklist div p{
+   color: #6947a0;
+   margin: 5px;
+}
+.tasklist div button{
+    color: #483333;
+    margin: 4px;
+    /* border: 1px solid black; */
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar{
+    display: none;
+}
+.createtask{
+    display: inline-block;
+    height: 300px;
+    width: 100vw;
+    margin: 50px 20px 0px 20px;
+    background-color: #2f2e36;
+    display: flex;
+}
+.div1{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 49%;
+    margin: 1%;
+}
+.div1 input{
+    width: 400px;
+    background-color: #483535;
+    border: 2px solid #53505a;
+}
+.div2{
+    display: flex;
+    flex-direction: column;
+    justify-content:space-around;
+    width: 38%;
+    margin: 1%;
+}
+.div2 textarea{
+    width: 600px;
+    background-color: #483535;
+    border: 2px solid #53505a;
+}
+.div2  button{
+    background-color: #483535;
+    border: 2px solid #fcfbff;
+}
+.Alltask{
+    width: 100vw;
+    background-color: #483333;
+    margin: 20px;
+    margin-left: 20px;
+    display: flex;
+    display: inline-block;
+    flex-direction: column;
+    overflow:scroll;
+}
+.Alltask div{
+   
+    width:90%;
+    height: 30px;
+    font-style: italic;
+    /* background-color:#e85656; */
+    margin-top: 10px;
+    margin-bottom: 30px;
+    padding: 10px;
+    display: flex;
+    /* background:none; */
+    color: #53505a;
+    justify-content: space-between;
+}
+.alltaskdiv1{
+    border: 2px dotted #e85656;
+}
+.alltaskdiv2{
+    background-color:#e85656;
+    border: 2px double #3d74cc;
+}
